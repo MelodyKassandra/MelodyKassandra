@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://github.com/MelodyKassandra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+in+training+%F0%9F%92%BB;Java+%C2%B7+Python+%C2%B7+C%23+%C2%B7+PHP+%C2%B7+JavaScript;React+%C2%B7+Laravel+%C2%B7+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+AWS+%E2%98%81%EF%B8%8F;From+English+teacher+to+developer+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB%E2%9E%A1%EF%B8%8F%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB" alt="Full-Stack Developer in training · Java · Python · C# · PHP · JavaScript · React · Laravel · Spring Boot · Docker · Nginx · AWS" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=F7A1C4&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+in+training+%F0%9F%92%BB;Java+%C2%B7+Python+%C2%B7+C%23+%C2%B7+PHP+%C2%B7+JavaScript;React+%C2%B7+Laravel+%C2%B7+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+AWS+%E2%98%81%EF%B8%8F;From+English+teacher+to+developer+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB%E2%9E%A1%EF%B8%8F%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB" alt="Full-Stack Developer in training · Java · Python · C# · PHP · JavaScript · React · Laravel · Spring Boot · Docker · Nginx · AWS" />
   </a>
 </p>
 
@@ -11,7 +11,7 @@
   <a href="mailto:melody.thiar@gmail.com" title="Send me an email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://piladea.vercel.app/" title="Piladea — live demo"><img src="https://img.shields.io/badge/Piladea-Live_demo-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" alt="Piladea live demo" /></a>
   <img src="https://img.shields.io/badge/📍_Spain-1a1b27?style=for-the-badge" alt="Spain" title="Based in Spain" />
-  <img src="https://komarev.com/ghpvc/?username=MelodyKassandra&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" title="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=MelodyKassandra&style=for-the-badge&color=F7A1C4&label=Profile+views" alt="Profile views" title="Profile views" />
 </p>
 
 ---
@@ -123,8 +123,8 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
 - 📝 **To document** — writing clear prompts, specs and READMEs in **Markdown** to keep projects organised and easy to hand over
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AI--assisted_development-BB9AF7?style=flat-square" alt="AI-assisted development" title="AI-assisted development" />
-  <img src="https://img.shields.io/badge/Prompt_engineering-7AA2F7?style=flat-square&logo=markdown&logoColor=white" alt="Prompt engineering" title="Prompt engineering in Markdown" />
+  <img src="https://img.shields.io/badge/AI--assisted_development-F7A1C4?style=flat-square" alt="AI-assisted development" title="AI-assisted development" />
+  <img src="https://img.shields.io/badge/Prompt_engineering-E875A3?style=flat-square&logo=markdown&logoColor=white" alt="Prompt engineering" title="Prompt engineering in Markdown" />
   <img src="https://img.shields.io/badge/Docs_in_Markdown-1a1b27?style=flat-square&logo=markdown&logoColor=white" alt="Docs in Markdown" title="Documentation written in Markdown" />
 </p>
 
@@ -229,14 +229,14 @@ Beyond my daily stack, I'm deeply curious about where technology is heading — 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MelodyKassandra&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" title="My contribution streak (includes private repos)" />
+  <img src="https://streak-stats.demolab.com?user=MelodyKassandra&theme=tokyonight&hide_border=true&ring=F7A1C4&fire=F7A1C4&currStreakLabel=F7A1C4&sideLabels=F7A1C4&dates=FBD3E3&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" title="My contribution streak (includes private repos)" />
 </p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake.svg" />
-    <img alt="Snake eating my contribution graph" title="My contributions, eaten by a snake 🐍" src="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" width="100%" />
+    <img alt="Snake eating my contribution graph" title="My contributions, eaten by a pink snake 🐍💗" src="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
