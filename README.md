@@ -22,10 +22,10 @@ I'm a **Multiplatform Application Development (DAM)** graduate from **IES Thiar*
 
 Before tech, I worked as an **English teacher**, which gave me strong communication, adaptability and mentoring skills that I now bring to every team and project I'm part of.
 
-- 🏆 Co-developed **Piladea**, a sustainable-mobility platform for the **Pilar de la Horadada Town Council**, as my DAM final project
+- 🏆 Built **Piladea** from scratch in a team of 3 — a sustainable-mobility platform for the **Pilar de la Horadada Town Council** and my DAM final project
 - 🌐 Building **full-stack web apps** with **React** on the front end and **Laravel / PHP** or **Spring Boot** on the back end
 - ☁️ Containerising and deploying projects with **Docker Compose**, **Nginx** and **AWS**
-- 🎮 Also love creative projects — like a **Unity + C#** game starring a little piglet 🐷
+- 🎮 Also love creative projects — like **El Cerdito Xuan**, a 2D endless runner made with **Unity + C#** 🐷
 - 🤝 Looking for **internships and junior roles** where I can contribute to real-world projects and keep growing
 - 💬 Ask me about **React, Laravel, Spring, Docker** or how teaching skills help in a dev team
 
@@ -137,11 +137,11 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
     <td width="100%">
       <h3>🏆 <a href="https://piladea.vercel.app/">Piladea</a> <sub><i>DAM final project · IES Thiar · 2025/26</i></sub></h3>
       <p>
-        Multiplatform platform built with the <b>Pilar de la Horadada Town Council</b> to promote sustainable mobility and boost the local economy:
+        Multiplatform platform built for the <b>Pilar de la Horadada Town Council</b> to promote sustainable mobility and boost the local economy:
         citizens register their walking or cycling routes, earn points and redeem them in local shops.
       </p>
       <ul>
-        <li>👥 Team of 6 · Adapted <b>Scrum</b> with dailies, <b>Trello</b> and <b>GitHub</b> version control</li>
+        <li>👥 Designed, built and deployed by a team of 3 · Adapted <b>Scrum</b> with dailies, <b>Trello</b> and <b>GitHub</b> version control</li>
         <li>🏗️ Decoupled multi-layer client-server architecture · <b>MVC + Repository + DTO</b> patterns</li>
         <li>🔐 Security with <b>Spring Security</b>, <b>JWT</b> authentication and <b>BCrypt</b> password hashing</li>
         <li>🗺️ Interactive maps with the <b>Mapbox API</b> and media storage with <b>Cloudinary</b></li>
@@ -163,11 +163,24 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
   <tr>
     <td width="100%">
       <!-- TODO: replace # with the repo or demo link of the game -->
-      <h3>🐷 <a href="#">Xuan the Piglet</a> <sub><i>Class project</i></sub></h3>
-      <p>A fun and colourful video game starring Xuan, a little piglet, built from scratch with <b>Unity</b> and <b>C#</b> as a class project.</p>
+      <h3>🐷 <a href="#">El Cerdito Xuan</a> <sub><i>2D platformer · Endless runner · PC</i></sub></h3>
+      <p>
+        Xuan is a rebellious little pig who refuses to accept a dull life on the <i>"Farm of Conformity"</i> — so he jumps the fence and starts an endless run towards freedom.
+        Players jump between platforms, collect coins and dodge spikes to beat their high score. No two runs are the same.
+      </p>
+      <ul>
+        <li>🎲 <b>Procedural level generation</b> — platforms (basic, short, trapped and elevated) are spawned from a prefab pool just outside the camera</li>
+        <li>♻️ <b>Memory optimisation</b> — off-screen platforms are recycled/destroyed to avoid lag and crashes</li>
+        <li>📈 <b>Difficulty curve</b> — game speed rises smoothly from 5 to 15 units/s as you survive longer</li>
+        <li>🏗️ <b>Clean architecture</b> — <code>PlayerController</code>, <code>LevelGenerator</code> and <code>GameManager</code>, using <b>Singleton</b> and <b>Observer</b> (events) patterns</li>
+        <li>🕹️ <b>Game feel</b> — ground detection with <code>Physics2D.OverlapCircle</code> and layer masks, tight capsule hitboxes and a tuned <b>Animator</b> state machine</li>
+        <li>💾 High score saved locally with <code>PlayerPrefs</code></li>
+      </ul>
       <p>
         <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" title="C#" />
         <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" title="Unity" />
+        <img src="https://img.shields.io/badge/2D_Physics-222222?style=flat-square&logo=unity&logoColor=white" alt="Unity 2D Physics" title="Unity 2D Physics" />
+        <img src="https://img.shields.io/badge/Itch.io_assets-FA5C5C?style=flat-square&logo=itchdotio&logoColor=white" alt="Itch.io sprites" title="Sprites from Itch.io" />
       </p>
     </td>
   </tr>
@@ -197,6 +210,19 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
 - ☁️ **Web deployment** — Docker, Docker Compose, Nginx and **AWS**
 - 🎨 **Web interface design** — responsive HTML & CSS, accessibility
 - 🧩 **Software design patterns** and best practices
+
+---
+
+## 🔭 What Fascinates Me
+
+Beyond my daily stack, I'm deeply curious about where technology is heading — and about the new **challenges and solutions** that come with such fast progress.
+
+| | Topic | What draws me in |
+|:-:|---|---|
+| 🧠 | **Artificial Intelligence & Neural Networks** | How machines learn from data, and how to use AI responsibly |
+| 🔐 | **Cybersecurity** | Protecting users and data in a world where every app is connected |
+| ⚛️ | **Quantum Computing** | A completely new way of computing — and what it means for today's security |
+| 🌍 | **Tech & Society** | The ethical, social and environmental impact of rapid tech change |
 
 ---
 
