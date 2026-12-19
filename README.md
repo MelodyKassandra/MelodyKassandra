@@ -232,14 +232,6 @@ Beyond my daily stack, I'm deeply curious about where technology is heading — 
   <img src="https://streak-stats.demolab.com?user=MelodyKassandra&theme=tokyonight&hide_border=true&ring=F7A1C4&fire=F7A1C4&currStreakLabel=F7A1C4&sideLabels=F7A1C4&dates=FBD3E3&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" title="My contribution streak (includes private repos)" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake.svg" />
-    <img alt="Snake eating my contribution graph" title="My contributions, eaten by a pink snake 🐍💗" src="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" width="100%" />
-  </picture>
-</p>
-
 <!--
   The classic stats card only shows public data on the shared instance.
   To include private commits, self-host github-readme-stats with your own token
