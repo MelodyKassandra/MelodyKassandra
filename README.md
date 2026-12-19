@@ -233,7 +233,11 @@ Beyond my daily stack, I'm deeply curious about where technology is heading — 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MelodyKassandra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" title="My contribution activity" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake.svg" />
+    <img alt="Snake eating my contribution graph" title="My contributions, eaten by a snake 🐍" src="https://raw.githubusercontent.com/MelodyKassandra/MelodyKassandra/output/github-snake-dark.svg" width="100%" />
+  </picture>
 </p>
 
 <!--
