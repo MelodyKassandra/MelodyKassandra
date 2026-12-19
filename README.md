@@ -2,78 +2,114 @@
 
 <p align="center">
   <a href="https://github.com/MelodyKassandra">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+in+training+%F0%9F%92%BB;React+%C2%B7+Laravel+%C2%B7+Docker;From+English+teacher+to+developer+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB%E2%9E%A1%EF%B8%8F%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=BB9AF7&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+in+training+%F0%9F%92%BB;Java+%C2%B7+Python+%C2%B7+C%23+%C2%B7+PHP+%C2%B7+JavaScript;React+%C2%B7+Laravel+%C2%B7+Spring+Boot;Docker+%C2%B7+Nginx+%C2%B7+AWS+%E2%98%81%EF%B8%8F;From+English+teacher+to+developer+%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB%E2%9E%A1%EF%B8%8F%F0%9F%91%A9%E2%80%8D%F0%9F%92%BB" alt="Full-Stack Developer in training · Java · Python · C# · PHP · JavaScript · React · Laravel · Spring Boot · Docker · Nginx · AWS" />
   </a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/melody-kassandra-monedero-garcia-intern/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:melody.thiar@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/📍_Spain-1a1b27?style=for-the-badge" alt="Spain" />
-  <img src="https://komarev.com/ghpvc/?username=MelodyKassandra&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" />
+  <a href="https://www.linkedin.com/in/melody-kassandra-monedero-garcia-intern/" title="LinkedIn"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:melody.thiar@gmail.com" title="Send me an email"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://piladea.vercel.app/" title="Piladea — live demo"><img src="https://img.shields.io/badge/Piladea-Live_demo-2ea44f?style=for-the-badge&logo=vercel&logoColor=white" alt="Piladea live demo" /></a>
+  <img src="https://img.shields.io/badge/📍_Spain-1a1b27?style=for-the-badge" alt="Spain" title="Based in Spain" />
+  <img src="https://komarev.com/ghpvc/?username=MelodyKassandra&style=for-the-badge&color=bb9af7&label=Profile+views" alt="Profile views" title="Profile views" />
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I'm a **Web Application Development (DAW)** student with a previous background in **Multiplatform Application Development (DAM)**, focused on building clean, scalable and user-centred solutions — from the database all the way to deployment.
+I'm a **Multiplatform Application Development (DAM)** graduate from **IES Thiar**, now studying **Web Application Development (DAW)**. I enjoy building clean, scalable and user-centred solutions — from the database all the way to the cloud.
 
 Before tech, I worked as an **English teacher**, which gave me strong communication, adaptability and mentoring skills that I now bring to every team and project I'm part of.
 
-- 🌐 Building **full-stack web apps** with **React** on the front end and **Laravel / PHP** on the back end
-- 🐳 Containerising and deploying projects with **Docker Compose** and **Nginx**
-- 📱 Background in **Java, Kotlin (Jetpack Compose)** and desktop/mobile development
-- 🌱 Currently working on **ecoLegio**, a gamified environmental education platform
+- 🏆 Co-developed **Piladea**, a sustainable-mobility platform for the **Pilar de la Horadada Town Council**, as my DAM final project
+- 🌐 Building **full-stack web apps** with **React** on the front end and **Laravel / PHP** or **Spring Boot** on the back end
+- ☁️ Containerising and deploying projects with **Docker Compose**, **Nginx** and **AWS**
+- 🎮 Also love creative projects — like a **Unity + C#** game starring a little piglet 🐷
 - 🤝 Looking for **internships and junior roles** where I can contribute to real-world projects and keep growing
-- 💬 Ask me about **React, Laravel, Docker** or how teaching skills help in a dev team
+- 💬 Ask me about **React, Laravel, Spring, Docker** or how teaching skills help in a dev team
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Front-end**
+<sub>💡 Hover over any icon to see its name.</sub>
+
+**Programming Languages <sub><i>(in the order I learned them)</i></sub>**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react&theme=dark" alt="Front-end" />
+  <a href="https://www.java.com/" target="_blank" rel="noreferrer" title="Java"><img src="https://skillicons.dev/icons?i=java&theme=dark" width="48" height="48" alt="Java" title="Java" /></a>
+  <a href="https://www.python.org/" target="_blank" rel="noreferrer" title="Python"><img src="https://skillicons.dev/icons?i=py&theme=dark" width="48" height="48" alt="Python" title="Python" /></a>
+  <a href="https://learn.microsoft.com/dotnet/csharp/" target="_blank" rel="noreferrer" title="C#"><img src="https://skillicons.dev/icons?i=cs&theme=dark" width="48" height="48" alt="C#" title="C#" /></a>
+  <a href="https://kotlinlang.org/" target="_blank" rel="noreferrer" title="Kotlin"><img src="https://skillicons.dev/icons?i=kotlin&theme=dark" width="48" height="48" alt="Kotlin" title="Kotlin" /></a>
+  <a href="https://www.php.net/" target="_blank" rel="noreferrer" title="PHP"><img src="https://skillicons.dev/icons?i=php&theme=dark" width="48" height="48" alt="PHP" title="PHP" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank" rel="noreferrer" title="JavaScript"><img src="https://skillicons.dev/icons?i=js&theme=dark" width="48" height="48" alt="JavaScript" title="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer" title="TypeScript"><img src="https://skillicons.dev/icons?i=ts&theme=dark" width="48" height="48" alt="TypeScript" title="TypeScript" /></a>
 </p>
 
-**Back-end**
+**Markup, Style & Data Languages**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,laravel,java,spring,hibernate,py&theme=dark" alt="Back-end" />
+  <a href="https://developer.mozilla.org/docs/Web/HTML" target="_blank" rel="noreferrer" title="HTML5"><img src="https://skillicons.dev/icons?i=html&theme=dark" width="48" height="48" alt="HTML5" title="HTML5" /></a>
+  <a href="https://developer.mozilla.org/docs/Web/CSS" target="_blank" rel="noreferrer" title="CSS3"><img src="https://skillicons.dev/icons?i=css&theme=dark" width="48" height="48" alt="CSS3" title="CSS3" /></a>
+  <a href="https://www.markdownguide.org/" target="_blank" rel="noreferrer" title="Markdown"><img src="https://skillicons.dev/icons?i=md&theme=dark" width="48" height="48" alt="Markdown" title="Markdown" /></a>
+  <a href="https://www.w3.org/XML/" target="_blank" rel="noreferrer" title="XML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" width="48" height="48" alt="XML" title="XML" /></a>
+  <a href="https://www.json.org/" target="_blank" rel="noreferrer" title="JSON"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/json/json-original.svg" width="48" height="48" alt="JSON" title="JSON" /></a>
+</p>
+
+**Front-end Frameworks & Libraries**
+<p align="left">
+  <a href="https://react.dev/" target="_blank" rel="noreferrer" title="React"><img src="https://skillicons.dev/icons?i=react&theme=dark" width="48" height="48" alt="React" title="React" /></a>
+</p>
+
+**Back-end Frameworks & Libraries**
+<p align="left">
+  <a href="https://laravel.com/" target="_blank" rel="noreferrer" title="Laravel"><img src="https://skillicons.dev/icons?i=laravel&theme=dark" width="48" height="48" alt="Laravel" title="Laravel" /></a>
+  <a href="https://spring.io/projects/spring-boot" target="_blank" rel="noreferrer" title="Spring Boot"><img src="https://skillicons.dev/icons?i=spring&theme=dark" width="48" height="48" alt="Spring Boot" title="Spring Boot" /></a>
+  <a href="https://hibernate.org/" target="_blank" rel="noreferrer" title="Hibernate / JPA"><img src="https://skillicons.dev/icons?i=hibernate&theme=dark" width="48" height="48" alt="Hibernate / JPA" title="Hibernate / JPA" /></a>
+</p>
+
+**Mobile, Desktop & Games**
+<p align="left">
+  <a href="https://developer.android.com/compose" target="_blank" rel="noreferrer" title="Android Studio (Kotlin · Jetpack Compose)"><img src="https://skillicons.dev/icons?i=androidstudio&theme=dark" width="48" height="48" alt="Android Studio (Kotlin · Jetpack Compose)" title="Android Studio (Kotlin · Jetpack Compose)" /></a>
+  <a href="https://flutter.dev/" target="_blank" rel="noreferrer" title="Flutter"><img src="https://skillicons.dev/icons?i=flutter&theme=dark" width="48" height="48" alt="Flutter" title="Flutter" /></a>
+  <a href="https://unity.com/" target="_blank" rel="noreferrer" title="Unity"><img src="https://skillicons.dev/icons?i=unity&theme=dark" width="48" height="48" alt="Unity" title="Unity" /></a>
 </p>
 
 **Databases**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="MySQL" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" alt="MariaDB" height="48" />
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql&theme=dark" width="48" height="48" alt="MySQL" title="MySQL" /></a>
+  <a href="https://mariadb.org/" target="_blank" rel="noreferrer" title="MariaDB"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mariadb/mariadb-original.svg" width="48" height="48" alt="MariaDB" title="MariaDB" /></a>
+  <a href="https://www.postgresql.org/" target="_blank" rel="noreferrer" title="PostgreSQL"><img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" /></a>
 </p>
 
-**DevOps & Deployment**
+**DevOps, Cloud & Deployment**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github&theme=dark" alt="DevOps" />
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer" title="Docker & Docker Compose"><img src="https://skillicons.dev/icons?i=docker&theme=dark" width="48" height="48" alt="Docker & Docker Compose" title="Docker & Docker Compose" /></a>
+  <a href="https://nginx.org/" target="_blank" rel="noreferrer" title="Nginx"><img src="https://skillicons.dev/icons?i=nginx&theme=dark" width="48" height="48" alt="Nginx" title="Nginx" /></a>
+  <a href="https://aws.amazon.com/" target="_blank" rel="noreferrer" title="AWS (Amazon Web Services)"><img src="https://skillicons.dev/icons?i=aws&theme=dark" width="48" height="48" alt="AWS (Amazon Web Services)" title="AWS (Amazon Web Services)" /></a>
+  <a href="https://vercel.com/" target="_blank" rel="noreferrer" title="Vercel"><img src="https://skillicons.dev/icons?i=vercel&theme=dark" width="48" height="48" alt="Vercel" title="Vercel" /></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer" title="Linux"><img src="https://skillicons.dev/icons?i=linux&theme=dark" width="48" height="48" alt="Linux" title="Linux" /></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer" title="Git"><img src="https://skillicons.dev/icons?i=git&theme=dark" width="48" height="48" alt="Git" title="Git" /></a>
+  <a href="https://github.com/" target="_blank" rel="noreferrer" title="GitHub"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" height="48" alt="GitHub" title="GitHub" /></a>
 </p>
 
-**Mobile & Desktop**
+**Tools**
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=kotlin,androidstudio,flutter,cs&theme=dark" alt="Mobile and Desktop" />
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer" title="Visual Studio Code"><img src="https://skillicons.dev/icons?i=vscode&theme=dark" width="48" height="48" alt="Visual Studio Code" title="Visual Studio Code" /></a>
+  <a href="https://www.jetbrains.com/idea/" target="_blank" rel="noreferrer" title="IntelliJ IDEA"><img src="https://skillicons.dev/icons?i=idea&theme=dark" width="48" height="48" alt="IntelliJ IDEA" title="IntelliJ IDEA" /></a>
+  <a href="https://www.postman.com/" target="_blank" rel="noreferrer" title="Postman (API testing)"><img src="https://skillicons.dev/icons?i=postman&theme=dark" width="48" height="48" alt="Postman (API testing)" title="Postman (API testing)" /></a>
 </p>
-
-**Markup & Data Languages**
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,md&theme=dark" alt="HTML and Markdown" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/XML-005FAD?style=for-the-badge&logo=xml&logoColor=white" alt="XML" height="48" />
-  <img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" height="48" />
-</p>
-
 **Also worked with**
-
-![JavaFX](https://img.shields.io/badge/JavaFX-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Swing](https://img.shields.io/badge/Java_Swing-5382A1?style=flat-square&logo=openjdk&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-6BA539?style=flat-square&logo=openapiinitiative&logoColor=white)
-![Laravel Sanctum](https://img.shields.io/badge/Laravel_Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![Odoo](https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white)
+<p align="left">
+  <a href="https://openjfx.io/" target="_blank" rel="noreferrer" title="JavaFX"><img src="https://img.shields.io/badge/JavaFX-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="JavaFX" title="JavaFX" /></a>
+  <a href="https://docs.oracle.com/javase/tutorial/uiswing/" target="_blank" rel="noreferrer" title="Java Swing"><img src="https://img.shields.io/badge/Java_Swing-5382A1?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java Swing" title="Java Swing" /></a>
+  <a href="https://spring.io/projects/spring-security" target="_blank" rel="noreferrer" title="Spring Security with JWT authentication"><img src="https://img.shields.io/badge/Spring_Security_+_JWT-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security with JWT authentication" title="Spring Security with JWT authentication" /></a>
+  <a href="https://laravel.com/docs/sanctum" target="_blank" rel="noreferrer" title="Laravel Sanctum (API authentication)"><img src="https://img.shields.io/badge/Laravel_Sanctum-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Sanctum (API authentication)" title="Laravel Sanctum (API authentication)" /></a>
+  <a href="https://restfulapi.net/" target="_blank" rel="noreferrer" title="RESTful APIs"><img src="https://img.shields.io/badge/REST_APIs-6BA539?style=for-the-badge&logo=openapiinitiative&logoColor=white" alt="RESTful APIs" title="RESTful APIs" /></a>
+  <a href="https://www.mapbox.com/" target="_blank" rel="noreferrer" title="Mapbox API"><img src="https://img.shields.io/badge/Mapbox-000000?style=for-the-badge&logo=mapbox&logoColor=white" alt="Mapbox API" title="Mapbox API" /></a>
+  <a href="https://cloudinary.com/" target="_blank" rel="noreferrer" title="Cloudinary API"><img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary API" title="Cloudinary API" /></a>
+  <a href="https://www.odoo.com/" target="_blank" rel="noreferrer" title="Odoo ERP"><img src="https://img.shields.io/badge/Odoo_ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white" alt="Odoo ERP" title="Odoo ERP" /></a>
+  <a href="https://trello.com/" target="_blank" rel="noreferrer" title="Trello and Scrum"><img src="https://img.shields.io/badge/Trello_·_Scrum-0052CC?style=for-the-badge&logo=trello&logoColor=white" alt="Trello and Scrum" title="Trello and Scrum" /></a>
+</p>
 
 ---
 
@@ -86,25 +122,67 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
 - 🔍 **To improve quality** — code reviews, debugging, refactoring suggestions and spotting edge cases
 - 📝 **To document** — writing clear prompts, specs and READMEs in **Markdown** to keep projects organised and easy to hand over
 
-![AI-assisted development](https://img.shields.io/badge/AI--assisted_development-BB9AF7?style=flat-square&logo=sparkles&logoColor=white)
-![Prompt engineering](https://img.shields.io/badge/Prompt_engineering-7AA2F7?style=flat-square&logo=markdown&logoColor=white)
-![Docs as code](https://img.shields.io/badge/Docs_in_Markdown-1a1b27?style=flat-square&logo=markdown&logoColor=white)
+<p align="left">
+  <img src="https://img.shields.io/badge/AI--assisted_development-BB9AF7?style=flat-square" alt="AI-assisted development" title="AI-assisted development" />
+  <img src="https://img.shields.io/badge/Prompt_engineering-7AA2F7?style=flat-square&logo=markdown&logoColor=white" alt="Prompt engineering" title="Prompt engineering in Markdown" />
+  <img src="https://img.shields.io/badge/Docs_in_Markdown-1a1b27?style=flat-square&logo=markdown&logoColor=white" alt="Docs in Markdown" title="Documentation written in Markdown" />
+</p>
 
 ---
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 <table>
   <tr>
-    <td>
-      <h3>🌱 <a href="https://github.com/MelodyKassandra/ecolegio">ecoLegio</a> <sub><i>🚧 in progress</i></sub></h3>
-      <p>Gamified environmental education platform for schools.</p>
+    <td width="100%">
+      <h3>🏆 <a href="https://piladea.vercel.app/">Piladea</a> <sub><i>DAM final project · IES Thiar · 2025/26</i></sub></h3>
       <p>
-        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" />
-        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" />
+        Multiplatform platform built with the <b>Pilar de la Horadada Town Council</b> to promote sustainable mobility and boost the local economy:
+        citizens register their walking or cycling routes, earn points and redeem them in local shops.
+      </p>
+      <ul>
+        <li>👥 Team of 6 · Adapted <b>Scrum</b> with dailies, <b>Trello</b> and <b>GitHub</b> version control</li>
+        <li>🏗️ Decoupled multi-layer client-server architecture · <b>MVC + Repository + DTO</b> patterns</li>
+        <li>🔐 Security with <b>Spring Security</b>, <b>JWT</b> authentication and <b>BCrypt</b> password hashing</li>
+        <li>🗺️ Interactive maps with the <b>Mapbox API</b> and media storage with <b>Cloudinary</b></li>
+        <li>🧪 Functional API testing and validation with <b>Postman</b></li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" title="Java" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" title="Spring Boot" />
+        <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate" title="Spring Data JPA / Hibernate" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" title="PostgreSQL" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" title="React" />
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" title="TypeScript" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" title="JSON Web Tokens" />
+        <img src="https://img.shields.io/badge/Mapbox-000000?style=flat-square&logo=mapbox&logoColor=white" alt="Mapbox" title="Mapbox API" />
+      </p>
+      <p>🔗 <a href="https://piladea.vercel.app/"><b>Visit the live site</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <!-- TODO: replace # with the repo or demo link of the game -->
+      <h3>🐷 <a href="#">Xuan the Piglet</a> <sub><i>Class project</i></sub></h3>
+      <p>A fun and colourful video game starring Xuan, a little piglet, built from scratch with <b>Unity</b> and <b>C#</b> as a class project.</p>
+      <p>
+        <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" title="C#" />
+        <img src="https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white" alt="Unity" title="Unity" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="100%">
+      <h3>🌱 <a href="https://github.com/MelodyKassandra/ecolegio">ecoLegio</a> <sub><i>🚧 in development</i></sub></h3>
+      <p>Gamified environmental education platform. Monorepo with a <b>React</b> front end, a <b>Laravel · MySQL · Sanctum</b> back end, and deployment with <b>Docker Compose · Nginx</b> on <b>AWS</b>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" title="React" />
+        <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel" title="Laravel" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" title="MySQL" />
+        <img src="https://img.shields.io/badge/Sanctum-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel Sanctum" title="Laravel Sanctum" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" title="Docker Compose" />
+        <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" alt="Nginx" title="Nginx" />
+        <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" title="Amazon Web Services" />
       </p>
     </td>
   </tr>
@@ -116,7 +194,7 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
 
 - ⚛️ **Client-side development** — modern JavaScript and React
 - 🐘 **Server-side development** — PHP, Laravel and REST APIs
-- 🐳 **Web deployment** — Docker, Docker Compose, Nginx and cloud basics
+- ☁️ **Web deployment** — Docker, Docker Compose, Nginx and **AWS**
 - 🎨 **Web interface design** — responsive HTML & CSS, accessibility
 - 🧩 **Software design patterns** and best practices
 
@@ -125,11 +203,11 @@ I treat AI as a **learning partner and a productivity tool**, not a shortcut. I 
 ## 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MelodyKassandra&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=MelodyKassandra&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="GitHub Streak" title="My contribution streak (includes private repos)" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MelodyKassandra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MelodyKassandra&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" title="My contribution activity" width="100%" />
 </p>
 
 <!--
